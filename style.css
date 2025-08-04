@@ -1,0 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: fantasy;
+}
+header{
+    height: 70px;
+    width: 90%;
+    margin: auto;
+    border-bottom: 1px solid black;
+}
