@@ -35,6 +35,7 @@ ul{
     width: 92%;
     margin: auto;
     display: flex;
+    border-bottom: 1px solid gray;
 }
 .lof{
     height: 85vh;
@@ -43,7 +44,6 @@ ul{
 .tus{
      height: 85vh;
     width: 50%;
-    background-color: red;
 }
 .un h1{
     font-size: 55px;
