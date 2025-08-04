@@ -33,14 +33,12 @@ ul{
 .un{
     height: 85vh;
     width: 92%;
-    background-color: black;
     margin: auto;
     display: flex;
 }
 .lof{
     height: 85vh;
     width: 50%;
-    background-color: green;
 }
 .tus{
      height: 85vh;
@@ -49,7 +47,25 @@ ul{
 }
 .un h1{
     font-size: 55px;
+    margin-top: 100px;
 }
 .un p{
     margin-top: 20px;
+}
+.input{
+    height: 70px;
+    width: 320px;
+    margin-left: 100px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.input input{
+    height: 40px;
+    padding: 14px;
+    border-radius: 20px;
+    border: none;
+    width: 200px;
+    margin-top: 10px;background-color: whitesmoke;
+
 }
